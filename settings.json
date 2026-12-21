@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
+    "ip": "fatalisSMP.aternos.me",
+    "port": 29360,
     "version": "1.21.1"
   },
   "position": {
@@ -30,9 +30,9 @@
       "repeat": true,
       "repeat-delay": 500,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Perzaan Gaming!",
-        "I like to play Minecraft!"
+        "rajveer ki maa ki chut ",
+        "tatti ka pani joshi tufani!",
+        "Asa mat karo meri jaan "
       ]
     },
     "chat-log": true,
@@ -51,6 +51,7 @@
       "enabled": true,
       "radius": 4,
       "speed": 3000
+      "jump": 3000
     },
     "look-around": {
       "enabled": true,
